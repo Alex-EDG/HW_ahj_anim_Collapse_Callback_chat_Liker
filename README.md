@@ -1,6 +1,6 @@
 # Домашнее задание к занятию "9. Анимации и CSS"
 
-[![Build status](https://ci.appveyor.com/api/projects/status/r4sl81v6silomw9q?svg=true)](https://ci.appveyor.com/project/Alex-EDG/HW_ahj_anim_Collapse_Callback_chat_Liker)
+[![Build status](https://ci.appveyor.com/api/projects/status/vn3e29nijl8ablam?svg=true)](https://ci.appveyor.com/project/Alex-EDG/hw-ahj-anim-collapse-callback-chat-liker)
 
 [Github Pages](https://alex-edg.github.io/HW_ahj_anim_Collapse_Callback_chat_Liker)
 
